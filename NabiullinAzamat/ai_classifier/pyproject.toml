@@ -1,0 +1,12 @@
+[project]
+name = "ai-classifier"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.165.0",
+    "pillow>=13.0.0",
+    "python-multipart>=0.0.34",
+    "ultralytics>=8.4.224",
+]
